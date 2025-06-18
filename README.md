@@ -52,10 +52,7 @@ Este projeto tem como objetivo desenvolver uma plataforma web para facilitar a a
 ## 🗂️ Estrutura de Branches
 
 - `main`: versão estável em produção
-- `develop`: integração das features em desenvolvimento
-- `feat/nome-da-feature`: desenvolvimento de novas funcionalidades
-- `fix/nome-da-correção`: correções de bugs
-- `docs/readme-ajustes`: documentação e README
+- `develop`: integração das features em desenvolvimento e desenvolvimento de novas funcionalidades
 
 ---
 
