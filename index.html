@@ -1,22 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="ConectPet - Plataforma para adoção de animais de estimação" />
+    <meta name="keywords" content="adoção, animais, pets, ONGs, ConectPet">
+
+        <!-- Fonte do Google -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+      <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="./styles/global.css" />
+    <link rel="stylesheet" href="./styles/styles.css" />
+
+    <title>ConectPet</title>
 </head>
 <body>
-    <header>
-        <h1>Petshop</h1>
-        <p>Animais</p>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">Sobre</a></li>
-                <li><a href="#contact">Contato</a></li>
-                <li><a href="#contact">animal</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav id="navigation">
+      <div class="wrapper">
+        <a class="logo" href="#home">
+            <img src="./assets/Logo.svg" alt="">
+        </a>
+
+        <form class="search-box">
+            <input class="search-txt" type="text" placeholder="Buscar animais ou raças..." />
+            <a class="search-btn" href="#">
+              <i class="fas fa-search"></i>
+            </a>
+        </form>
+
+
+        <div class="menu">
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#animais">Animais</a></li>
+            <li><a href="#ongs">ONGs</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+
+          <a class="button" href="#">Login</a>
+        </div>
+      </div>
+    </nav>
+
+<section id="home">
+  <div class="wrapper">
+    <div class="cards">
+      <article class="card">
+        <h2>Faça uma Doação</h2>
+        <p>
+          Sua doação ajuda a cuidar de animais que precisam de amor e proteção.
+          Contribua para que eles tenham uma nova chance de encontrar um lar.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Apadrinhe um Peludo</h2>
+        <p>
+          Não pode adotar? Você ainda pode ajudar! Ao apadrinhar, você contribui
+          para o cuidado e bem-estar de um animal, garantindo alimento, saúde e carinho.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Não compre. Adote</h2>
+        <p>
+          Milhares de animais esperam por um lar cheio de amor. Ao adotar, você oferece
+          uma segunda chance e combate o abandono.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+    </section>
 </body>
 </html>

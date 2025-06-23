@@ -1,0 +1,152 @@
+/*================= HEADER ==================== */
+
+
+/*================= NAVIGATION ==================== */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffd54f;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+nav .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .wrapper .logo img {
+    width: 120px;
+    height: 120px;
+}
+
+/*================= SEARCH ==================== */
+.search-box {
+  background: #353b48;
+  height: 60px;
+  border-radius: 40px;
+  padding: 10px;
+}
+
+.search-btn {
+  color: #00a8ff;
+  float: right;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #353b48;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 2s;
+}
+
+.search-txt {
+  border: none;
+  background: none;
+  outline: none;
+  float: left;
+  padding: 0;
+  font-size: 16px; /* 1rem */
+  transition: 0.4s;
+  line-height: 40px;
+  width: 0px; /* 40px * 6 */
+  color: white;
+}
+
+.search-box:hover .search-txt {
+  width: 200px; /* 40px * 5 */
+  padding: 0 6px;
+} 
+
+.search-box:hover .search-btn {
+  background: white;
+} 
+
+nav .wrapper .menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav .wrapper .menu ul{
+    display: flex;
+    gap: 2.5rem; /* 40px */
+
+}
+
+nav .wrapper .menu ul li a{
+    color: #3b82f6;
+    font-family: 'Roboto Slab', sans-serif;
+    font-weight: bold;
+    font-size: 1.125rem; /* 18px */
+    transition: color 0.2s;
+}
+
+nav .wrapper .menu ul li a:hover{
+    color: #1565c0;
+}
+
+nav .wrapper .menu .button{
+    font-family: 'Roboto Slab', sans-serif;
+    font-weight: bold;
+    font-size: 1.125rem; /* 18px */
+    background: #1565c0;
+    width: 200px;
+    height: 60px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*================= HOME ==================== */
+
+#home .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: space-between;
+  margin: 32px 0;
+}
+
+#home .cards .card {
+width: 306px;
+    min-height: 320px;
+    background: #1565c0;
+    border-radius: 15px;
+    padding: 24px 20px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+    display: flex
+;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: box-shadow 0.2s, transform 0.2s;
+    align-content: center;
+    align-items: center;
+}
+
+#home .cards .card h2{
+  font-family: 'Roboto Slab', sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem; /* 24px */
+  color: white;
+  margin-bottom: 16px;
+}
+
+#home .cards .card p{
+  font-family: 'Roboto Slab', sans-serif;
+  font-weight: bold;
+  font-size: 1rem; /* 24px */
+  color: white;
+  margin-bottom: 16px;
+  text-align: center;
+  line-height: 1.5;
+}
+
