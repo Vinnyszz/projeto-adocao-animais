@@ -6,6 +6,19 @@
   text-decoration: none;
 }
 
+:root {
+  --c09: #00a8ff;
+  --c08: #1565c0;
+  --c07: #3b82f6;
+  --c06: #212121;
+  --c05: #333333;
+  --c04: #464646;
+  --c03: #606060;
+  --c02: #FFd54F;
+  --c01: #FFe9a4;
+  --c00: #ffffff;
+}
+
 ul {
   list-style: none;
 }
@@ -17,9 +30,8 @@ a {
 
 .wrapper {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1160px;
   margin: 0 auto;
 
-  background: #ffd54f;
-
+  background: var(--c02);
 }
