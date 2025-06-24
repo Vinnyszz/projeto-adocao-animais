@@ -95,14 +95,22 @@ nav .wrapper .menu .button{
     font-family: 'Roboto Slab', sans-serif;
     font-weight: bold;
     font-size: 1.125rem; /* 18px */
-    background: var(--c09);
+    background: var(--c08);
     width: 200px;
     height: 60px;
     border-radius: 50px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--c07);
+    color: var(--c00);
     font-weight: bold;
     text-decoration: none;
+}
+
+nav .wrapper .menu .button:hover{
+
+    color: var(--c08);
+    background: none;
+    border: 2px solid var(--c08);
+    transition: 0.2s;
 }
