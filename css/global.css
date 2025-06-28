@@ -19,6 +19,23 @@
   --c00: #ffffff;
 }
 
+/* Barra de rolagem para Chrome, Edge e Safari */
+::-webkit-scrollbar {
+  width: 10px;
+  background: #e3f2fd;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1565c0;
+  border-radius: 8px;
+}
+
+/* Barra de rolagem para Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1565c0 #e3f2fd;
+}
+
 body {
   background-color: var(--c01);
 }
