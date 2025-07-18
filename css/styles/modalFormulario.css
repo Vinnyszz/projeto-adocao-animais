@@ -1,0 +1,96 @@
+.modal-overlayFormulario {
+  background-color: rgba(0,0,0,0.7);
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  opacity: 0;
+  visibility: hidden; 
+}
+
+.modal-formulario {
+  background-color: white;
+  width: 50%;
+  height: 70%;
+  margin: 5vh auto;
+  border-radius: 15px;
+  position: relative; 
+} 
+
+.modal-formulario .close-modal-formulario {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 24px;
+  color: #1565c0;
+  cursor: pointer;
+}
+
+.modal-formulario-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+}
+
+
+.modal-overlayFormulario.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+
+
+form {
+    max-width: 500px;
+}
+
+.linha {
+    display: flex;
+    gap: 10px;
+}
+
+.campo {
+    flex: 1;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #2d89ef;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b5dbf;
+}
+
+
+
+
+
+
+
+
+
+
+
+
