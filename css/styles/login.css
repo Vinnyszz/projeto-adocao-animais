@@ -1,0 +1,60 @@
+#login .login-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#login .login-header img {
+    width: 100px;
+    height: auto;
+}
+
+#login .wrapper {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#login h2 {
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  color: #1565C0;
+  margin-bottom: 10px;
+}
+
+#login p {
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    color: #1565C0;
+    margin-bottom: 20px;
+}
+
+#login .login-container form {
+    
+    border: 1px solid #1565C0;
+    border-radius: 10px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#login .login-container form  input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#login .login-container form a {
+    color: #1565C0;
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: 'Roboto', sans-serif;
+}
+
