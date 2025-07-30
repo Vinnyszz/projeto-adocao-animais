@@ -10,18 +10,14 @@
     />
     <meta name="keywords" content="adoção, animais, pets, ONGs, ConectPet" />
 
-    <!-- Fonte do Google -->
     <link
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Font Awesome CDN -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-
     <link rel="stylesheet" href="./css/global.css" />
     <link rel="stylesheet" href="./css/styles.css" />
 
@@ -52,7 +48,6 @@
             <li><a href="#ongs">ONGs</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
-
         </div>
       </div>
     </nav>
@@ -64,25 +59,22 @@
             <img src="./assets/Logo.svg" alt="" />
           </a>
 
-          <h2>Faça Seu Login</h2>
-          <p>Para poder adotar um animalzinho você precisa ter um cadastro</p>
+          <h2>Recuperar Senha</h2>
+          <p>Digite seu e-mail e redefina a sua senha</p>
         </div>
 
-         <div class="login-container">
-            <h2>Login</h2>
-            <form>
-              <input type="email" placeholder="E-mail" required>
-              <input type="password" placeholder="Senha" required>
-              <input type="password-repeat" placeholder="Repetir Senha" required>
-              <button class="button" type="submit">Cadastra Senha</button>
-              
-            </form>
-          </div>
-        
+        <div class="login-container">
+          <h2>Redefinir Senha</h2>
+          <form onsubmit="recuperarSenha(event)">
+            <input type="email" id="email" placeholder="E-mail" required />
+            <input type="password" id="novaSenha" placeholder="Nova Senha" required />
+            <input type="password" id="repetirSenha" placeholder="Repetir Senha" required />
+            <button class="button" type="submit">Cadastrar Nova Senha</button>
+          </form>
+        </div>
       </div>
     </section>
 
- 
     <footer class="footer">
       <div class="wrapper">
         <div class="footer-content">
@@ -96,5 +88,41 @@
         </div>
       </div>
     </footer>
+
+    <script>
+      function recuperarSenha(event) {
+        event.preventDefault();
+
+        const email = document.getElementById("email").value;
+        const novaSenha = document.getElementById("novaSenha").value;
+        const repetirSenha = document.getElementById("repetirSenha").value;
+
+        if (novaSenha !== repetirSenha) {
+          alert("As senhas não coincidem!");
+          return;
+        }
+
+        fetch("http://localhost:3001/recuperar-senha", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ email, novaSenha }),
+        })
+          .then((res) => res.json())
+          .then((data) => {
+            if (data.mensagem === "Senha atualizada com sucesso!") {
+              alert("Senha redefinida com sucesso!");
+              window.location.href = "login.html";
+            } else {
+              alert(data.mensagem || "Erro ao redefinir senha.");
+            }
+          })
+          .catch((error) => {
+            console.error("Erro:", error);
+            alert("Erro ao conectar com o servidor.");
+          });
+      }
+    </script>
   </body>
 </html>
