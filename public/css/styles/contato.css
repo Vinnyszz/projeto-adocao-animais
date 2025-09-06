@@ -1,0 +1,123 @@
+/* ======= ESTILOS ESPECÍFICOS PARA A PÁGINA DE CONTATO ======= */
+.contato-content {
+    padding: 2rem 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contato-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contato-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    background: var(--c00);
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.form-coluna {
+    flex: 1;
+    min-width: 300px;
+}
+
+.form-grupo {
+    margin-bottom: 1.5rem;
+}
+
+.form-grupo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--c05);
+    font-weight: 500;
+}
+
+.form-grupo input,
+.form-grupo textarea,
+.form-grupo select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--c03);
+    border-radius: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--c00);
+}
+
+.form-grupo input:focus,
+.form-grupo textarea:focus,
+.form-grupo select:focus {
+    outline: none;
+    border-color: var(--c08);
+    box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.1);
+}
+
+.form-grupo textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.select-duplo {
+    display: flex;
+    gap: 1rem;
+}
+
+.select-duplo .form-grupo {
+    flex: 1;
+}
+
+.btn-enviar {
+    font-family: 'Roboto Slab', serif;
+    font-weight: bold;
+    font-size: 1.125rem;
+    background: var(--c08);
+    border: none;
+    border-radius: 50px;
+    padding: 0 32px;
+    min-width: 180px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--c00);
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border 0.2s;
+    text-decoration: none;
+    margin-top: 1rem;
+}
+
+.btn-enviar:hover {
+    color: var(--c08);
+    background: var(--c00);
+    border: 2px solid var(--c08);
+}
+
+/* ======= MOBILE FIRST RESPONSIVO ======= */
+@media (max-width: 768px) {
+    .contato-form {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+    
+    .form-coluna {
+        min-width: 100%;
+    }
+    
+    .btn-enviar {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .select-duplo {
+        flex-direction: column;
+        gap: 0;
+    }
+}

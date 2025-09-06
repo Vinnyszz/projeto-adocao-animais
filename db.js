@@ -1,22 +1,22 @@
-// db.js
-export const dados = [
+const pets = [
   {
     id: 1,
-    nome: "Pretinhas",
+    nome: "Pretinha",
     estado: "Rio de Janeiro",
-    img: "./assets/animais/pet1.jpeg",
-    local: "jardim ipe, São Paulo",
+    img: "/assets/animais/Pretinha.jpg",
+    local: "Jardim Ipe, Rio de Janeiro",
     descricao:
-      "Tem 1 aninho e foi abandonado acorrentado em um viaduto por antigos tutores, sem água e comida. Foi resgatado e cuidado pelo Paraíso. Apesar do trauma, é um peludinho super dócil e ama pessoas, além de conviver bem com outros animais.",
+      "Pretinha foi abandonada na Rua Amadeu José Barroso, perto do Posto de Saúde, na Boa Sorte (Barra Mansa). Foi abandonada com os pontos da castração inflamados. Damyana, moradora do bairro, se sensibilizou a começou a cuidar dela. Ela é alimentado, mas dorme na rua, porque ela não consegue adotá-lo. Apesar dos esforços dela e de outras moradoras, outras pessoas ameaçam dar chumbinho e sumir com ela. Damyana pagou um banho no petshop para fazer as fotos e aumentar o interesse que alguém possa ter para adotá-la. Pretinha e Snoopy foram abandonados juntos e uma adoção conjunta seria um grande sonho. No entanto, também pode ser adotados separadamente. Pretinha é tranquila e corre os riscos que todo animal corre nas ruas, por isso, precisa de uma casa, de amor e de segurança.", 
     idade: "2 anos",
     porte: "Médio",
+    
   },
   {
     id: 2,
     nome: "Luna",
     estado: "São Paulo",
-    img: "./assets/animais/pet2.jpeg",
-    local: "jardim ipe, São Paulo",
+    img: "/assets/animais/Olivia.jpg",
+    local: "Jardim Ipe, São Paulo",
     descricao:
       "Luna é uma cadelinha de 3 anos, muito dócil e carinhosa. Ela foi resgatada de uma situação de maus-tratos e agora está pronta para encontrar um lar amoroso.",
     idade: "3 anos",
@@ -24,68 +24,26 @@ export const dados = [
   },
   {
     id: 3,
-    nome: "Thor",
-    estado: "São Paulo",
-    img: "./assets/animais/pet3.jpeg",
-    local: "jardim ipe, São Paulo",
+    nome: "Snoopy",
+    estado: "Parana",
+    img: "/assets/animais/Snoopy.jpg",
+    local: "Boa Sorte, Barra Mansa",
     descricao:
-      "Thor é um gato de 1 ano, muito brincalhão e curioso. Ele adora explorar novos lugares e brincar com brinquedos.",
-    idade: "1 ano",
+      "Snoopy foi abandonado na Rua Amadeu José Barroso, perto do Posto de Saúde, na Boa Sorte (Barra Mansa). Foi abandonado com dermatite pelo corpo. Damyana, moradora do bairro, se sensibilizou e começou a cuidar dele. Ele é alimentado, mas dorme na rua, porque ela não consegue adotá-lo. Apesar dos esforços dela e de outras moradoras, outras pessoas ameaçam dar chumbinho e sumir com ele. Ela pagou um banho no petshop para fazer as fotos dele e aumentar o interesse que alguém possa ter para adotá-lo. Ele é tranquilo e corre os riscos que todo animal corre nas ruas, por isso, precisa de uma casa, de amor e de segurança.",
+    idade: "A partir de 1 ano",
     porte: "Pequeno",
   },
   {
     id: 4,
     nome: "Bella",
     estado: "São Paulo",
-    img: "./assets/animais/pet4.jpeg",
-    local: "jardim ipe, São Paulo",
+    img: "/assets/animais/faltaNome.jpg",
+    local: "Jardim Ipe, São Paulo",
     descricao:
       "Bella é uma cadela de 4 anos, muito tranquila e amorosa. Ela adora passear e receber carinho.",
     idade: "4 anos",
     porte: "Médio",
   },
-  {
-    id: 5,
-    nome: "Max",
-    estado: "São Paulo",
-    img: "./assets/animais/adocao-batata.jpeg",
-    local: "jardim ipe, São Paulo",
-    descricao:
-      "Max é um gato de 2 anos, muito independente e curioso. Ele adora explorar novos lugares e brincar com brinquedos.",
-    idade: "2 anos",
-    porte: "Pequeno",
-  },
-  {
-    id: 6,
-    nome: "Lola",
-    estado: "São Paulo",
-    img: "./assets/animais/adocao-berlin.jpeg",
-    local: "jardim ipe, São Paulo",
-    descricao:
-      "Lola é uma cadelinha de 5 anos, muito dócil e carinhosa. Ela foi resgatada de uma situação de maus-tratos e agora está pronta para encontrar um lar amoroso.",
-    idade: "5 anos",
-    porte: "Pequeno",
-  },
-  {
-    id: 7,
-    nome: "Leo",
-    estado: "São Paulo",
-    img: "./assets/animais/adocao-bruna.jpeg",
-    local: "jardim ipe, São Paulo",
-    descricao:
-      "Leo é um gato de 3 anos, muito brincalhão e curioso. Ele adora explorar novos lugares e brincar com brinquedos.",
-    idade: "3 anos",
-    porte: "Pequeno",
-  },
-  {
-    id: 8,
-    nome: "Molly",
-    estado: "São Paulo",
-    img: "./assets/animais/adocao-caes-chima.jpeg",
-    local: "jardim ipe, São Paulo",
-    descricao:
-      "Molly é uma cadelinha de 6 anos, muito tranquila e amorosa. Ela adora passear e receber carinho.",
-    idade: "6 anos",
-    porte: "Médio",
-  },
 ];
+
+module.exports = pets;

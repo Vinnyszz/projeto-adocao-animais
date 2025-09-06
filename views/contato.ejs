@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ConectPet - Plataforma para adoção de animais de estimação" />
+    <meta name="keywords" content="adoção, animais, pets, ONGs, ConectPet" />
+
+    <!-- Fonte do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Seus estilos -->
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/styles/contato.css" />
+  </head>
+  <body>
+    <%- include('partials/navegador') %>
+
+    <main class="contato-content">
+      <div class="contato-intro">
+        <h1 class="title">CONTATO</h1>
+        <p>Entre em contato conosco caso tenha alguma dúvida</p>
+      </div>
+
+      <form method="post" action="" name="formulario" class="contato-form">
+        <div class="form-coluna esquerda">
+          <div class="form-grupo">
+            <input type="text" name="nome" id="nome" placeholder="Nome completo" class="g">
+          </div>
+          
+          <div class="form-grupo">
+            <input type="text" name="cep" id="cep" placeholder="CEP" class="m">
+          </div>
+          
+          <div class="form-grupo">
+            <input type="text" name="complemento" id="complemento" placeholder="Complemento" class="m">
+          </div>
+          
+          <div class="form-grupo">
+            <input type="text" name="endereco" id="endereco" placeholder="Endereço completo (rua, bairro, número)" class="g">
+          </div>
+          
+          <div class="select-duplo">
+            <div class="form-grupo">
+              <select name="estado" id="estado">
+                <option value="">Estado</option>
+                <option value="AC">Acre</option>
+                <option value="AL">Alagoas</option>
+                <option value="AP">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espírito Santo</option>
+                <option value="GO">Goiás</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernambuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+              </select>
+            </div>
+            
+            <div class="form-grupo">
+              <select name="cidade" id="cidade">
+                <option value="">Cidade</option>
+                <option value="" disabled>Selecione o estado primeiro</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-grupo">
+            <input type="text" name="telefone" id="telefone" placeholder="Telefone" class="g">
+          </div>
+          
+          <div class="form-grupo">
+            <input type="email" name="email" id="email" placeholder="E-mail" class="g">
+          </div>
+          
+          <div class="form-grupo">
+            <input type="text" name="assunto" id="assunto" placeholder="Assunto" class="g">
+          </div>
+        </div>
+        
+        <div class="form-coluna direita">
+          <div class="form-grupo">
+            <textarea name="mensagem" id="mensagem" class="g" placeholder="Sua mensagem"></textarea>
+          </div>
+          
+          <input type="hidden" name="inserir">
+          <button type="button" class="btn-enviar" onclick="verificacao()">Enviar Mensagem</button>
+        </div>
+      </form>
+    </main>
+
+    <%- include('partials/footer') %>
+
+    <script>
+      // Função de verificação (mantida do código original)
+      function verificacao() {
+        // Sua lógica de verificação aqui
+        alert("Mensagem enviada com sucesso!");
+      }
+      
+      // Script simples para preencher cidades baseado no estado selecionado
+      document.addEventListener('DOMContentLoaded', function() {
+        const estadoSelect = document.getElementById('estado');
+        const cidadeSelect = document.getElementById('cidade');
+        
+        // Dados de exemplo (substitua com dados reais se necessário)
+        const cidadesPorEstado = {
+          'SP': ['São Paulo', 'Campinas', 'Santos', 'Guarulhos', 'São Bernardo do Campo'],
+          'RJ': ['Rio de Janeiro', 'Niterói', 'Petrópolis', 'Campos dos Goytacazes', 'Duque de Caxias'],
+          'MG': ['Belo Horizonte', 'Uberlândia', 'Juiz de Fora', 'Contagem', 'Betim']
+          // Adicione outros estados e cidades conforme necessário
+        };
+        
+        estadoSelect.addEventListener('change', function() {
+          // Limpar options existentes (exceto a primeira)
+          while (cidadeSelect.options.length > 1) {
+            cidadeSelect.remove(1);
+          }
+          
+          // Adicionar cidades baseadas no estado selecionado
+          if (this.value && cidadesPorEstado[this.value]) {
+            // Remover a opção desabilitada
+            cidadeSelect.remove(0);
+            
+            cidadesPorEstado[this.value].forEach(function(cidade) {
+              const option = document.createElement('option');
+              option.value = cidade;
+              option.textContent = cidade;
+              cidadeSelect.appendChild(option);
+            });
+          } else {
+            // Se não houver estado selecionado, adicionar a opção desabilitada
+            if (cidadeSelect.options.length === 0) {
+              const option = document.createElement('option');
+              option.value = "";
+              option.textContent = "Selecione o estado primeiro";
+              option.disabled = true;
+              cidadeSelect.appendChild(option);
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

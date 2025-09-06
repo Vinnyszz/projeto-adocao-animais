@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ConectPet - Plataforma para adoção de animais de estimação" />
+    <meta name="keywords" content="adoção, animais, pets, ONGs, ConectPet" />
+
+    <!-- Fonte do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Seus estilos -->
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/styles/ongs.css" />
+  </head>
+  <body>
+    <%- include('partials/navegador') %>
+
+    <main>
+      <div class="ongs-content">
+        <div class="ongs-intro">
+          <h1 class="title">ONGs Parceiras</h1>
+          <p>Conheça as ONGs que fazem parte do projeto ConectPet e descubra como você pode ajudar.</p>
+        </div>
+        
+        <div class="ongs-lista">
+          <!-- ONG 1 -->
+          <div class="ong-card" data-ong-id="1">
+            <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="ONG Late e Mia" class="ong-card-img">
+            <div class="ong-card-content">
+              <h3>Late e Mia</h3>
+              <p>Há 15 anos resgatando e cuidando de gatos doentes em Barra Mansa e região.</p>
+              <span class="btn-saiba-mais">Saiba mais</span>
+            </div>
+          </div>
+          
+          <!-- ONG 2 -->
+          <div class="ong-card" data-ong-id="2">
+            <img src="https://images.unsplash.com/photo-1628996634670-bb7e057e65bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="ONG Patas Amigas" class="ong-card-img">
+            <div class="ong-card-content">
+              <h3>Patas Amigas</h3>
+              <p>Atuando há 8 anos no resgate e adoção responsável de cães em situação de vulnerabilidade.</p>
+              <span class="btn-saiba-mais">Saiba mais</span>
+            </div>
+          </div>
+          
+          <!-- ONG 3 -->
+          <div class="ong-card" data-ong-id="3">
+            <img src="https://images.unsplash.com/photo-1415369629372-26f2fe60c467?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Projeto Vida Animal" class="ong-card-img">
+            <div class="ong-card-content">
+              <h3>Projeto Vida Animal</h3>
+              <p>Especializada em resgates de emergência e reabilitação de animais vítimas de maus-tratos.</p>
+              <span class="btn-saiba-mais">Saiba mais</span>
+            </div>
+          </div>
+          
+          <!-- ONG 4 -->
+          <div class="ong-card" data-ong-id="4">
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Amigos dos Bichos" class="ong-card-img">
+            <div class="ong-card-content">
+              <h3>Amigos dos Bichos</h3>
+              <p>Atuando desde 2010 com foco em castração e conscientização sobre posse responsável.</p>
+              <span class="btn-saiba-mais">Saiba mais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Modal para Late e Mia -->
+    <div id="modal-ong-1" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Late e Mia</h2>
+          <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="ONG Late e Mia" class="modal-ong-img">
+          <p>
+            A ONG Late e Mia vai completar 15 anos de existência em agosto de 2025. Ela foi criada e é mantida por Maria Lucia Gama, professora aposentada que se dedica incansavelmente à proteção animal.<br><br>
+            Atualmente, a ONG cuida prioritariamente de gatos doentes, seja com esporotricose, sarna ou outras, uma vez que esses têm menor chance de serem ajudados e acolhidos.<br><br>
+            Para se manter, a ONG tem um bazar para vender diversos produtos e gerar a renda para pagar aluguel, água, luz, internet, veterinário, despesas com alimentação e limpeza dos gatos.<br><br>
+            Além disso, a ONG conta com doações de pessoas físicas e de voluntários, que doam dinheiro, trabalho, tempo e objetos em bom estado para serem vendidos.<br><br>
+            A ONG fica em Barra Mansa, mas acolhe animais doentes de Volta Redonda, Pinheiral, Três Poços e não conta com o apoio de nenhuma instituição pública ou privada.
+          </p>
+          <div class="modal-ajuda">
+            <h3>Como ajudar</h3>
+            <p>
+              Doe via pix: <strong>lateemiabm@outlook.com</strong><br>
+              Doação via Apoia-se: <a href="https://apoia.se/lateemia" target="_blank">https://apoia.se/lateemia</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal para Patas Amigas -->
+    <div id="modal-ong-2" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Patas Amigas</h2>
+          <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <img src="https://images.unsplash.com/photo-1551334787-21e10bd78c2b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="ONG Patas Amigas" class="modal-ong-img">
+          <p>
+            A ONG Patas Amigas atua há 8 anos no resgate e reabilitação de cães em situação de risco. Fundada por um grupo de amigos apaixonados por animais, a organização já ajudou centenas de cães a encontrarem um lar amoroso.<br><br>
+            Nossa missão é promover o bem-estar animal através de resgates, tratamentos veterinários, campanhas de castração e conscientização sobre posse responsável.<br><br>
+            Mantemos um abrigo com capacidade para 50 cães, onde oferecemos cuidados até que eles sejam adotados. Contamos com uma equipe de voluntários dedicados e parcerias com clínicas veterinárias.<br><br>
+            Realizamos feiras de adoção todos os meses em diferentes pontos da cidade, além de eventos para arrecadar fundos para nossos gastos com alimentação, medicamentos e manutenção do abrigo.
+          </p>
+          <div class="modal-ajuda">
+            <h3>Como ajudar</h3>
+            <p>
+              Doe via pix: <strong>patasamigas@ong.com</strong><br>
+              Seja um voluntário: <a href="mailto:voluntarios@patasamigas.com">voluntarios@patasamigas.com</a><br>
+              Doação de ração: nossos pontos de coleta estão espalhados pela cidade.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal para Projeto Vida Animal -->
+    <div id="modal-ong-3" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Projeto Vida Animal</h2>
+          <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <img src="https://images.unsplash.com/photo-1415369629372-26f2fe60c467?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Projeto Vida Animal" class="modal-ong-img">
+          <p>
+            O Projeto Vida Animal é especializado em resgates de emergência e reabilitação de animais vítimas de maus-tratos, acidentes e abandonos. Atuamos há 5 anos com uma equipe treinada para situações de risco.<br><br>
+            Possuímos uma unidade de tratamento intensivo animal equipada para procedimentos complexos e reabilitação. Nossos veterinários e cuidadores trabalham 24 horas para salvar vidas.<br><br>
+            Além dos resgates, desenvolvemos programas educativos em escolas e comunidades, ensinando sobre respeito aos animais e posse responsável.<br><br>
+            Mantemos parcerias com órgãos públicos para denúncias de maus-tratos e operações de resgate em larga escala. Já participamos de operações que resultaram no fechamento de criadouros irregulares e apreensão de animais em situação de risco.
+          </p>
+          <div class="modal-ajuda">
+            <h3>Como ajudar</h3>
+            <p>
+              Doe via pix: <strong>vidaanimal@ong.com</strong><br>
+              Plantão de denúncias: (21) 9999-9999<br>
+              Doação de medicamentos: entre em contato para saber quais precisamos no momento<br>
+              Apadrinhe um animal em tratamento: contribua com os custos específicos de um animal
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal para Amigos dos Bichos -->
+    <div id="modal-ong-4" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Amigos dos Bichos</h2>
+          <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Amigos dos Bichos" class="modal-ong-img">
+          <p>
+            A ONG Amigos dos Bichos atua desde 2010 com foco principal em campanhas de castração e conscientização sobre posse responsável. Já realizamos mais de 5.000 castrações em animais de comunidades carentes.<br><br>
+            Nossa missão é reduzir o abandono e os maus-tratos através da esterilização e educação. Acreditamos que a castração em massa é a forma mais eficaz e humana de controle populacional animal.<br><br>
+            Mantemos uma parceria com clínicas veterinárias que oferecem preços especiais para nossos projetos, além de termos uma van adaptada para realizar castrações em regiões distantes do centro urbano.<br><br>
+            Realizamos palestras em escolas, empresas e comunidades, mostrando a importância da castração, da vacinação e dos cuidados básicos com os animais.
+          </p>
+          <div class="modal-ajuda">
+            <h3>Como ajudar</h3>
+            <p>
+              Doe via pix: <strong>amigosdosbichos@ong.com</strong><br>
+              Seja um ponto de coleta de ração<br>
+              Divulgue nossas campanhas de castração<br>
+              Voluntarie-se para ajudar em eventos
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <%- include('partials/footer') %>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        // Abrir modal ao clicar em um card de ONG
+        const ongCards = document.querySelectorAll('.ong-card');
+        ongCards.forEach(card => {
+          card.addEventListener('click', function() {
+            const ongId = this.getAttribute('data-ong-id');
+            const modal = document.getElementById(`modal-ong-${ongId}`);
+            if (modal) {
+              modal.style.display = 'block';
+              document.body.style.overflow = 'hidden'; // Impede scroll na página principal
+            }
+          });
+        });
+        
+        // Fechar modal ao clicar no botão de fechar
+        const closeButtons = document.querySelectorAll('.close-modal');
+        closeButtons.forEach(button => {
+          button.addEventListener('click', function() {
+            const modal = this.closest('.modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Restaura scroll
+          });
+        });
+        
+        // Fechar modal ao clicar fora do conteúdo
+        const modals = document.querySelectorAll('.modal');
+        modals.forEach(modal => {
+          modal.addEventListener('click', function(e) {
+            if (e.target === this) {
+              this.style.display = 'none';
+              document.body.style.overflow = 'auto'; // Restaura scroll
+            }
+          });
+        });
+        
+        // Fechar modal com a tecla ESC
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape') {
+            modals.forEach(modal => {
+              if (modal.style.display === 'block') {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Restaura scroll
+              }
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
