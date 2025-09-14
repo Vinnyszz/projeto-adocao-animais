@@ -1,12 +1,19 @@
-// controllers/petsController.js
-const pets = require('../db'); // Importa os dados do arquivo db.js
+const fs = require('fs');
+const path = require('path');
+
+// Caminho para o JSON
+const petsFilePath = path.join(__dirname, '../data/pets.json');
+
+// Função para carregar os pets do JSON
+function carregarPets() {
+  const jsonData = fs.readFileSync(petsFilePath, 'utf-8');
+  return JSON.parse(jsonData);
+}
 
 // Listar todos os pets para a página /animais
 exports.listarPets = async (req, res) => {
   try {
-    // Usa os dados importados do db.js
-    const dados = pets;
-
+    const dados = carregarPets();
     res.render("animais", { dados });
   } catch (error) {
     console.error(error);
@@ -18,6 +25,7 @@ exports.listarPets = async (req, res) => {
 exports.petDetalhes = async (req, res) => {
   try {
     const id = parseInt(req.params.id);
+    const pets = carregarPets();
     const pet = pets.find(p => p.id === id);
 
     if (!pet) {
@@ -34,9 +42,8 @@ exports.petDetalhes = async (req, res) => {
 // Página inicial /, mostra pets em destaque
 exports.home = async (req, res) => {
   try {
-    // Pega alguns pets em destaque (primeiros 3 do array)
+    const pets = carregarPets();
     const petsHome = pets.slice(0, 3);
-
     res.render("index", { petsHome });
   } catch (error) {
     console.error(error);
@@ -47,6 +54,7 @@ exports.home = async (req, res) => {
 // Buscar pets por termo /search?termo=...
 exports.searchPets = async (req, res) => {
   try {
+    const pets = carregarPets();
     const termo = req.query.termo?.toLowerCase() || '';
 
     const results = pets.filter(pet => 
@@ -54,8 +62,6 @@ exports.searchPets = async (req, res) => {
       pet.descricao.toLowerCase().includes(termo) ||
       pet.local.toLowerCase().includes(termo) ||
       (pet.estado && pet.estado.toLowerCase().includes(termo))
-      // Note: removi especie e raca pois não existem no seu db.js
-      // Se precisar desses campos, você pode adicioná-los ao db.js
     );
 
     res.render("results", { results, termo });
@@ -68,7 +74,6 @@ exports.searchPets = async (req, res) => {
 // Controller para listar ONGs na página ongs.ejs
 exports.listarOngs = async (req, res) => {
   try {
-    // Dados mockados de ONGs
     const ongs = [
       {
         id: 1,

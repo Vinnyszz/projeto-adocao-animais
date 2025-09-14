@@ -1,7 +1,7 @@
 const pets = [
   {
     id: 1,
-    nome: "Pretinha",
+    nome: "Pretinhas",
     estado: "Rio de Janeiro",
     img: "/assets/animais/Pretinha.jpg",
     local: "Jardim Ipe, Rio de Janeiro",

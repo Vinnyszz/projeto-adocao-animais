@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="/css/global.css" />
     <link rel="stylesheet" href="/css/styles.css" />
+    <title>Pets para adoção</title>
   </head>
   <body>
     <%- include('partials/navegador') %>
@@ -20,18 +21,22 @@
 
         <div class="cards-para-adocao">
           <div class="cards">
-            <% dados.forEach(pet => { %>
-              <a href="/pet/<%= pet.id %>">
-                <div class="card">
-                  <div class="card-pet">
-                    <div class="card-pet-header">Para Adoção</div>
-                    <img src="<%= pet.img %>" alt="<%= pet.nome %>" />
-                    <h3><%= pet.nome %></h3>
-                    <span><%= pet.local %></span>
+            <% if (dados && dados.length > 0) { %>
+              <% dados.forEach(pet => { %>
+                <a href="/pet/<%= pet.id %>">
+                  <div class="card">
+                    <div class="card-pet">
+                      <div class="card-pet-header">Para Adoção</div>
+                       <img src="/assets/animais/<%= pet.img %>" alt="<%= pet.nome %>" />
+                      <h3><%= pet.nome %></h3>
+                      <span><%= pet.local %>, <%= pet.estado %></span>
+                    </div>
                   </div>
-                </div>
-              </a>
-            <% }); %>
+                </a>
+              <% }); %>
+            <% } else { %>
+              <p>Nenhum pet disponível no momento.</p>
+            <% } %>
           </div>
         </div>
       </div>
@@ -39,3 +44,4 @@
 
     <%- include('partials/footer') %>
   </body>
+</html>
