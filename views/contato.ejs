@@ -26,7 +26,7 @@
         <p>Entre em contato conosco caso tenha alguma dúvida</p>
       </div>
 
-      <form method="post" action="" name="formulario" class="contato-form">
+      <form method="post" action="/enviar-email" name="formulario" class="contato-form">
         <div class="form-coluna esquerda">
           <div class="form-grupo">
             <input type="text" name="nome" id="nome" placeholder="Nome completo" class="g">
@@ -105,9 +105,13 @@
           </div>
           
           <input type="hidden" name="inserir">
-          <button type="button" class="btn-enviar" onclick="verificacao()">Enviar Mensagem</button>
+          <button type="submit" class="btn-enviar" onclick="verificacao()">Enviar Mensagem</button>
         </div>
       </form>
+      
+      <% if (mensagemStatus) { %>
+        <p style="margin-top: 20px; font-weight: bold;"><%= mensagemStatus %></p>
+      <% } %>
     </main>
 
     <%- include('partials/footer') %>

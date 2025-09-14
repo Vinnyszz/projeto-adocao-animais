@@ -5,7 +5,7 @@ module.exports = {
     },
     
     contato(req, res) {
-        res.render('contato')
+        res.render('contato', {mensagemStatus: null})
     },
 
     animais(req, res) {
