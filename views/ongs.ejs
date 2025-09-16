@@ -185,6 +185,18 @@
 
     <script>
       document.addEventListener('DOMContentLoaded', function() {
+        // Comparar o ongId que vem na URL para abrir o modal da ONG referente ao animal
+        const urlParams = new URLSearchParams(window.location.search);
+        const ongIdFromUrl = urlParams.get("ongId");
+
+        if (ongIdFromUrl) {
+          const modal = document.getElementById(`modal-ong-${ongIdFromUrl}`);
+          if (modal) {
+            modal.style.display = "block";
+            document.body.style.overflow = "hidden";
+          }
+        }
+
         // Abrir modal ao clicar em um card de ONG
         const ongCards = document.querySelectorAll('.ong-card');
         ongCards.forEach(card => {

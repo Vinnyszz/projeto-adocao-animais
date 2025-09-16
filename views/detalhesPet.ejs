@@ -45,6 +45,15 @@
         <p><i class="fas fa-map-marker-alt"></i> <strong>Local:</strong> <%= pet.local %></p>
         <p><i class="fas fa-dog"></i> <strong>Porte:</strong> <%= pet.porte %></p>
         <p><i class="fas fa-birthday-cake"></i> <strong>Idade:</strong> <%= pet.idade %></p>
+
+        <!-- Botão para a página da ONG -->
+        <% if (pet.ongId) { %>
+          <div class="ong-link">
+            <a href="/ongs?ongId=<%= pet.ongId %>" class="btn-ong">
+              <i class="fas fa-hand-holding-heart"></i> Conhecer a ONG responsável
+            </a>
+          </div>
+        <% } %>
       </div>
 
   

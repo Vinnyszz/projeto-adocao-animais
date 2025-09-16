@@ -197,3 +197,29 @@
     padding: 10px 16px;
   }
 }
+
+/* Estilos para o botão da ONG */
+.ong-link {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.btn-ong {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--c08) 0%, var(--c07) 100%);
+  color: var(--c00);
+  padding: 12px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn-ong:hover {
+  background: linear-gradient(90deg, #1e40af 0%, var(--c08) 100%);
+}
+
+.btn-ong i {
+  margin-right: 8px;
+}
