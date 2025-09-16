@@ -1,0 +1,42 @@
+{
+  "name": "conectpet",
+  "version": "1.0.0",
+  "description": "Este projeto tem como objetivo desenvolver uma plataforma web para facilitar a adoção responsável de animais em situação de rua, conectando adotantes e protetores de forma simples, organizada e segura.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:seed": "node prisma/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "nodemailer": "^7.0.6"
+  },
+  "devDependencies": {
+    "connect-livereload": "^0.6.1",
+    "livereload": "^0.9.3",
+    "nodemon": "^3.0.1",
+    "prisma": "^5.22.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinnyszz/projeto-adocao-animais.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vinnyszz/projeto-adocao-animais/issues"
+  },
+  "homepage": "https://github.com/Vinnyszz/projeto-adocao-animais#readme"
+}
