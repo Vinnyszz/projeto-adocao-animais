@@ -51,7 +51,7 @@ exports.home = async (req, res) => {
   }
 }
 
-// Buscar pets por termo /search?termo=...
+// Buscar pets por termo /results?termo=...
 exports.searchPets = async (req, res) => {
   try {
     const pets = carregarPets();
@@ -68,6 +68,27 @@ exports.searchPets = async (req, res) => {
   } catch (error) {
     console.error(error);
     res.status(500).render('error', { message: 'Erro ao buscar pets' });
+  }
+}
+
+// 🔹 Buscar pets pela navbar /buscar?q=...
+exports.buscarPets = async (req, res) => {
+  try {
+    const pets = carregarPets();
+    const termo = req.query.q?.toLowerCase() || '';
+
+    const resultado = pets.filter(pet => 
+      pet.nome.toLowerCase().includes(termo) ||
+      pet.especie.toLowerCase().includes(termo) ||
+      pet.local.toLowerCase().includes(termo) ||
+      (pet.estado && pet.estado.toLowerCase().includes(termo)) ||
+      pet.descricao.toLowerCase().includes(termo)
+    );
+
+    res.render("results", { results: resultado, termo });
+  } catch (error) {
+    console.error(error);
+    res.status(500).render('error', { message: 'Erro ao buscar pets pela navbar' });
   }
 }
 

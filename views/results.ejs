@@ -25,35 +25,40 @@
     <!-- Seus estilos -->
     <link rel="stylesheet" href="/css/global.css" />
     <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <%- include('partials/navegador') %>
 
-</head>
-<body>
-  
-  <%- include('partials/navegador') %>
-
-  <section id="result">
-    <h2>Resultados para "<%= termo %>"</h2>
-    <% if (results.length === 0) { %>
-      <p>Nenhum animal encontrado.</p>
-       <a href="/animais">
-      <img class="petNaoEncontrado" src="/assets/petNaoEncontrado.png" alt="Pet não encontrado" width="180" />
-       </a>
+    <section id="result">
+      <h2>Resultados para "<%= termo %>"</h2>
+      <% if (results.length === 0) { %>
+        <p>Nenhum animal encontrado.</p>
+        <a href="/animais">
+          <img
+            class="petNaoEncontrado"
+            src="/assets/petNaoEncontrado.png"
+            alt="Pet não encontrado"
+            width="180"
+          />
+        </a>
       <% } else { %>
-      <ul>
-        <% results.forEach(pet => { %>
-          <li>
-            <img src="<%= pet.img %>" alt="<%= pet.nome %>" width="120" />
-            <h3><a href="/pet/<%= pet.id %>"><%= pet.nome %></a></h3>
-            <p><strong>Estado:</strong> <%= pet.estado %> | <strong>Porte:</strong> <%= pet.porte %></p>
-            <p><%= pet.descricao.substring(0, 120) %>...</p>
-          </li>
-        <% }) %>
-      </ul>
-    <% } %>
-  </section>
+        <ul class="results-grid">
+          <% results.forEach(pet => { %>
+            <li class="pet-card">
+              <img src="<%= pet.img %>" alt="<%= pet.nome %>" class="pet-img" />
+              <h3><a href="/pet/<%= pet.id %>" class="pet-name"><%= pet.nome %></a></h3>
+              <p>
+                <strong>Estado:</strong> <%= pet.estado %> |
+                <strong>Porte:</strong> <%= pet.porte %>
+              </p>
+              <p><%= pet.descricao.substring(0, 120) %>...</p>
+              <a href="/pet/<%= pet.id %>" class="btn-detalhes">Ver detalhes</a>
+            </li>
+          <% }) %>
+        </ul>
+      <% } %>
+    </section>
 
-  
-
-  <%- include('partials/footer') %>
-</body>
+    <%- include('partials/footer') %>
+  </body>
 </html>

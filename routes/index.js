@@ -9,7 +9,8 @@ const authController = require('../controllers/authController');
 router.get('/', petsController.home);
 router.get('/contato', homeController.contato);
 router.get('/animais', petsController.listarPets);
-router.get('/results', petsController.searchPets);
+router.get('/results', petsController.searchPets); // já existe
+router.get('/buscar', petsController.buscarPets);  // 🔹 nova rota de busca
 router.get('/ongs', petsController.listarOngs);
 
 // Rotas de pets
