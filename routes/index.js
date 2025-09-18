@@ -17,13 +17,13 @@ router.get('/ongs', petsController.listarOngs);
 router.get('/pet/:id', petsController.petDetalhes);
 
 // Rotas de autenticação
-router.get('/login', authController.showLogin);
-router.get('/register', authController.showRegister);
-router.get('/forgot-password', authController.showForgotPassword);
-router.get('/logout', authController.logout);
+// router.get('/login', authController.showLogin);
+// router.get('/register', authController.showRegister);
+// router.get('/forgot-password', authController.showForgotPassword);
+// router.get('/logout', authController.logout);
 
-router.post('/login', authController.login);
-router.post('/register', authController.register);
-router.post('/reset-password', authController.resetPassword);
+// router.post('/login', authController.login);
+// router.post('/register', authController.register);
+// router.post('/reset-password', authController.resetPassword);
 
 module.exports = router;

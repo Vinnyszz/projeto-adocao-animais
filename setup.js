@@ -22,13 +22,13 @@ try {
 }
 
 // Configurar Prisma
-console.log('🔧 Configurando o banco de dados...');
-try {
-  execSync('npx prisma generate', { stdio: 'inherit' });
-  console.log('✅ Prisma configurado com sucesso');
-} catch (error) {
-  console.error('❌ Erro ao configurar o Prisma:', error.message);
-}
+// console.log('🔧 Configurando o banco de dados...');
+// try {
+//   execSync('npx prisma generate', { stdio: 'inherit' });
+//   console.log('✅ Prisma configurado com sucesso');
+// } catch (error) {
+//   console.error('❌ Erro ao configurar o Prisma:', error.message);
+// }
 
-console.log('✨ Configuração concluída!');
-console.log('👉 Execute "npm run dev" para iniciar o servidor');
+// console.log('✨ Configuração concluída!');
+// console.log('👉 Execute "npm run dev" para iniciar o servidor');
