@@ -45,7 +45,7 @@
         <ul class="results-grid">
           <% results.forEach(pet => { %>
             <li class="pet-card">
-              <img src="<%= pet.img %>" alt="<%= pet.nome %>" class="pet-img" />
+              <img src="/assets/animais/<%= pet.img %>" alt="<%= pet.nome %>" class="pet-img" />
               <h3><a href="/pet/<%= pet.id %>" class="pet-name"><%= pet.nome %></a></h3>
               <p>
                 <strong>Estado:</strong> <%= pet.estado %> |
