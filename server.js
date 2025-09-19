@@ -10,6 +10,7 @@ const app = express();
 
 // Configurações
 app.set("view engine", "ejs");
+app.set("views", __dirname + "/views");
 app.use(express.static("public"));
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
@@ -24,7 +25,7 @@ app.use(
   })
 );
 
-// Middleware para tornar a sessão disponível em todas as views
+// Middleware para sessão nas views
 app.use((req, res, next) => {
   res.locals.usuario = req.session.usuario || null;
   next();
@@ -87,8 +88,5 @@ app.use((req, res) => {
   res.status(404).render("error", { message: "Página não encontrada" });
 });
 
-// Apenas UM app.listen no final
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Servidor rodando na porta ${PORT}`);
-});
+// Exporta para a Vercel
+module.exports = app;
