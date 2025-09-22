@@ -37,18 +37,5 @@
         "especie": "Cachorro",
         "ong":"",
         "ongId": 1
-    },
-    {
-        "id": 4,
-        "nome": "dog",
-        "estado": "São Paulo",
-        "local": "São Paulo",
-        "img":"dog.jpg",
-        "descricao": "Dog foi abandonado na Rua fffff, na Boa Sorte ",
-        "idade": "1 ano",
-        "porte": "Pequeno",
-        "especie": "Cachorro",
-        "ong":"",
-        "ongId": 1
     }
 ]
