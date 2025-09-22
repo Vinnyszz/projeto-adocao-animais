@@ -88,5 +88,13 @@ app.use((req, res) => {
   res.status(404).render("error", { message: "Página não encontrada" });
 });
 
+// Trecho para conseguir rodar localmente
+if (process.env.NODE_ENV !== "production") {
+  const port = process.env.PORT || 3000;
+  app.listen(port, () => {
+    console.log(`🚀 Servidor rodando em http://localhost:${port}`);
+  });
+}
+
 // Exporta para a Vercel
 module.exports = app;
