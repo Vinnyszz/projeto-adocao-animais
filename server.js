@@ -21,9 +21,14 @@ app.use(
     secret: "conectpet-secret-key",
     resave: false,
     saveUninitialized: true,
-    cookie: { secure: process.env.NODE_ENV === "production" }, // seguro no Vercel
+    cookie: { secure: process.env.NODE_ENV === "production" },
   })
 );
+
+// Se estiver em produção (Heroku) com HTTPS
+if (process.env.NODE_ENV === "production") {
+  app.set("trust proxy", 1);
+}
 
 // Middleware para sessão nas views
 app.use((req, res, next) => {
@@ -56,12 +61,7 @@ app.post("/enviar-email", async (req, res) => {
       from: email,
       to: process.env.EMAIL_USER, // envia para você mesmo
       subject: `Contato do site: ${assunto}`,
-      text: `
-        Nome: ${nome}
-        Email: ${email}
-        Assunto: ${assunto}
-        Mensagem: ${mensagem}
-      `,
+      text: `Nome: ${nome}\nEmail: ${email}\nAssunto: ${assunto}\nMensagem: ${mensagem}`,
     };
 
     await transporter.sendMail(mailOptions);
@@ -88,5 +88,9 @@ app.use((req, res) => {
   res.status(404).render("error", { message: "Página não encontrada" });
 });
 
-// Exporta para o Vercel
+// Iniciar o servidor (Heroku)
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Servidor rodando na porta ${PORT}`));
+
+// Para compatibilidade com Vercel, se necessário
 module.exports = app;
