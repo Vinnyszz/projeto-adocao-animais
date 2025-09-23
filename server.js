@@ -2,6 +2,7 @@ const express = require("express");
 const session = require("express-session");
 const nodemailer = require("nodemailer");
 const dotenv = require("dotenv");
+const path = require("path");
 const routeIndex = require("./routes/index");
 
 dotenv.config();
@@ -10,8 +11,8 @@ const app = express();
 
 // Configurações
 app.set("view engine", "ejs");
-app.set("views", __dirname + "/views");
-app.use(express.static("public"));
+app.set("views", path.join(__dirname, "views"));
+app.use(express.static(path.join(__dirname, "public"))); // ✅ Caminho absoluto
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
@@ -21,7 +22,7 @@ app.use(
     secret: "conectpet-secret-key",
     resave: false,
     saveUninitialized: true,
-    cookie: { secure: false },
+    cookie: { secure: false }, // se for HTTPS, mudar para true
   })
 );
 
@@ -54,7 +55,7 @@ app.post("/enviar-email", async (req, res) => {
 
     let mailOptions = {
       from: email,
-      to: process.env.EMAIL_USER, // vai enviar para você mesmo
+      to: process.env.EMAIL_USER,
       subject: `Contato do site: ${assunto}`,
       text: `
         Nome: ${nome}
@@ -88,13 +89,4 @@ app.use((req, res) => {
   res.status(404).render("error", { message: "Página não encontrada" });
 });
 
-// Trecho para conseguir rodar localmente
-// if (process.env.NODE_ENV !== "production") {
-//   const port = process.env.PORT || 3000;
-//   app.listen(port, () => {
-//     console.log(`🚀 Servidor rodando em http://localhost:${port}`);
-//   });
-// }
-
-// Exporta para a Vercel
 module.exports = app;
