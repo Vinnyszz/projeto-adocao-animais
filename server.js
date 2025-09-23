@@ -21,7 +21,7 @@ app.use(
     secret: "conectpet-secret-key",
     resave: false,
     saveUninitialized: true,
-    cookie: { secure: false },
+    cookie: { secure: process.env.NODE_ENV === "production" }, // seguro no Vercel
   })
 );
 
@@ -54,7 +54,7 @@ app.post("/enviar-email", async (req, res) => {
 
     let mailOptions = {
       from: email,
-      to: process.env.EMAIL_USER, // vai enviar para você mesmo
+      to: process.env.EMAIL_USER, // envia para você mesmo
       subject: `Contato do site: ${assunto}`,
       text: `
         Nome: ${nome}
@@ -88,13 +88,5 @@ app.use((req, res) => {
   res.status(404).render("error", { message: "Página não encontrada" });
 });
 
-// Trecho para conseguir rodar localmente
-// if (process.env.NODE_ENV !== "production") {
-//   const port = process.env.PORT || 3000;
-//   app.listen(port, () => {
-//     console.log(`🚀 Servidor rodando em http://localhost:${port}`);
-//   });
-// }
-
-// Exporta para a Vercel
+// Exporta para o Vercel
 module.exports = app;
