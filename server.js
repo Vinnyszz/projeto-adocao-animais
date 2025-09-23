@@ -35,12 +35,12 @@ app.use((req, res, next) => {
 // Rotas principais
 app.use("/", routeIndex);
 
-// Rota da página de contato
+// Contato
 app.get("/contato", (req, res) => {
   res.render("contato", { mensagemStatus: null });
 });
 
-// Rota para envio do e-mail
+// Envio de email
 app.post("/enviar-email", async (req, res) => {
   const { nome, email, assunto, mensagem } = req.body;
 
@@ -71,7 +71,7 @@ app.post("/enviar-email", async (req, res) => {
       mensagemStatus: "✅ Mensagem enviada com sucesso!",
     });
   } catch (error) {
-    console.error(error);
+    console.error("Erro no envio de e-mail:", error);
     res.render("contato", {
       mensagemStatus: "❌ Erro ao enviar a mensagem. Tente novamente.",
     });
@@ -84,9 +84,10 @@ app.use((err, req, res, next) => {
   res.status(500).render("error", { message: "Algo deu errado!" });
 });
 
-// 404 handler
+// 404
 app.use((req, res) => {
   res.status(404).render("error", { message: "Página não encontrada" });
 });
+
 
 module.exports = app;
