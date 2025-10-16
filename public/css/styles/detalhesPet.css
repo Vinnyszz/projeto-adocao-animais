@@ -223,3 +223,21 @@
 .btn-ong i {
   margin-right: 8px;
 }
+
+.pet-contato {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--c05);
+  background: #f9fafb;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.pet-contato i {
+  color: var(--c07);
+}

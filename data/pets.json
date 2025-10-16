@@ -10,21 +10,10 @@
         "porte": "Médio",
         "especie": "Cachorro",
         "ong":"",
-        "ongId": 1
+        "ongId": 1,
+        "contato": "(24) 99907-8702 - Damyana"
     },
-    {
-        "id": 2,
-        "nome": "Olívia",
-        "estado": "Rio de Janeiro",
-        "local": "Barra Mansa",
-        "img":"Olivia.jpg",
-        "descricao": "Oliívia chegou ao Late e Mia com cerca de 6 meses de idade, teve seus filhotes e foi castrada. Seus filhotes foram doados e ela continua no bazar. Ela é muito carinhosa e alegre, adora a companhia das pessoas. Mas não gosta muito da companhia de outros gatos, talvez tenha dificuldade em uma casa com outros gatinhos e é ideal para quem pretende ter apenas um gatinho.",
-        "idade": "1 ano",
-        "porte": "Pequeno",
-        "especie": "Gato",
-        "ong":"",
-        "ongId": 1
-    },
+
     {
         "id": 3,
         "nome": "Snoopy",
@@ -36,6 +25,7 @@
         "porte": "Pequeno",
         "especie": "Cachorro",
         "ong":"",
-        "ongId": 1
+        "ongId": 1,
+        "contato": "(24) 98858-8453 - Norma"
     }
 ]

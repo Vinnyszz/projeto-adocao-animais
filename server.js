@@ -91,3 +91,11 @@ app.use((req, res) => {
 
 
 module.exports = app;
+
+// Se o ambiente não for produção (ex: local), inicia o servidor
+if (process.env.NODE_ENV !== "production") {
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => {
+    console.log(`Servidor rodando em http://localhost:${PORT}`);
+  });
+}

@@ -33,7 +33,16 @@
     <div class="pet-detalhes">
       <h1><%= pet.nome %></h1>
       <div class="pet-container">
-         <img src="/assets/animais/<%= pet.img %>" alt="<%= pet.nome %>"  alt="Foto de <%= pet.nome %>" />
+        <div class="pet-imagem">
+          <img src="/assets/animais/<%= pet.img %>" alt="<%= pet.nome %>" />
+          
+          <!-- mostra o contato abaixo da imagem -->
+          <% if (pet.contato) { %>
+            <p class="pet-contato">
+              <i class="fas fa-phone"></i> <strong>Contato:</strong> <%= pet.contato %>
+            </p>
+          <% } %>
+        </div>
         <div class="pet-descricao">
           <h2>Sobre <%= pet.nome %></h2>
           <p><%= pet.descricao %></p>
@@ -72,7 +81,7 @@
     </div>
 
 
-      <a class="btn-voltar" href="/">← Voltar</a>
+      <a class="btn-voltar" href="/animais">← Voltar</a>
     </div>
 
   <%- include('partials/footer') %>
