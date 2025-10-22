@@ -27,5 +27,110 @@
         "ong":"",
         "ongId": 1,
         "contato": "(24) 98858-8453 - Norma"
+    },
+    
+    {
+        "id": 4,
+        "nome": "Marley",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"Marley.jpg",
+        "descricao": "Quando era filhote, ela nunca imaginou que aos 5 anos o destino dela mudaria tanto... A tutora infelizmente adoeceu e hoje está acamada. A família não tem condições de ficar com ela e nos pediu ajuda para encontrar um novo lar cheio de amor. Super dócil, vacinada e com castração gratuita garantida",
+        "idade": "5 anos",
+        "porte": "Médio",
+        "especie": "Cachorro",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
+    },
+
+    {
+        "id": 5,
+        "nome": "Tobi",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"Tobi.jpg",
+        "descricao": "Quando era filhote, ela nunca imaginou que aos 5 anos o destino dela mudaria tanto... A tutora infelizmente adoeceu e hoje está acamada. A família não tem condições de ficar com ela e nos pediu ajuda para encontrar um novo lar cheio de amor. Super dócil, vacinada e com castração gratuita garantida.",
+        "idade": "5 anos",
+        "porte": "Pequeno",
+        "especie": "Cachorro",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
+    },
+
+    {
+        "id": 6,
+        "nome": "Melinha",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"Melinha.jpeg",
+        "descricao": "Melinha, como foi carinhosamente apelidada, apareceu na CSN, no pátio de manobras na altura da Ponte Alta. Ela já é castrada, vermifugada e desparasitada, porte médio, vamos garantir todo protocolo vacinal e tem uma característica única: sua cabecinha tortinha, que só a deixa ainda mais especial. Hoje, a Melinha está em um lar temporário, segura e recebendo todo o carinho possível. Mas essa é apenas uma solução provisória! Ela precisa encontrar uma família definitiva o quanto antes. Melinha é extremamente dócil, carinhosa e carente. Tudo o que ela deseja é um cantinho cheio de amor e alguém para chamar de seu. É impossível não se encantar com essa doçura!.",
+        "idade": "Não identificado",
+        "porte": "Médio",
+        "especie": "Cachorro",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
+    },
+
+    {
+        "id": 7,
+        "nome": "(NOME INDEFINIDO)",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"nome_indef..jpeg",
+        "descricao": "Essa pequena foi resgatada das ruas e agora está em busca de uma família muito especial.  Ela é adulta, tem aproximadamente 1 a 2 aninhos, já está vermifugada, desparasitada e tem castração gratuita garantida (a data será marcada ainda essa semana!). Super dócil e cheia de gratidão, basta olhar pra carinha dela pra sentir o quanto está feliz por ter sido salva.",
+        "idade": "2 anos",
+        "porte": "Pequeno",
+        "especie": "Cachorro",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
+    },
+
+    {
+        "id": 8,
+        "nome": "Caramelo",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"Caramelo.jpeg",
+        "descricao": "Caramelo, foi esse o nome que foi dado ao doce cãozinho que encontraram no meio da Dutra, entre os carros, completamente perdido e assustado, a segundos de ser atropelado. Sem pensar duas vezes, pessoas do bem levaram ele direto ao veterinário e lá descobriram que ele carregava o peso de uma vida difícil: várias doenças, todas tratáveis e já em tratamento. Hoje, Caramelo está em um lar temporário recebendo todo o cuidado que merece, mas infelizmente a pessoa que está ajudando não consegue mantê-lo lá por muito tempo.  Ele é um cão extremamente dócil, ainda um pouco inseguro (como não seria, depois de tudo?), mas basta um carinho para que ele se entregue e demonstre toda a sua gratidão. Já não é um filhote, e talvez por isso seu pedido seja ainda mais especial: um lar onde ele possa, finalmente, descansar e sentir o amor que nunca teve. Se você acredita em recomeços e quer mudar a vida de um cão que sobreviveu ao abandono e ainda assim continua acreditando nas pessoas, o Caramelo está te esperando.",
+        "idade": "Não identificado",
+        "porte": "Médio",
+        "especie": "Cachorro",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
+    },
+
+    {
+        "id": 9,
+        "nome": "Lolly",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"Lolly.jpeg",
+        "descricao": "Essa linda dálmata tem 9 aninhos e um coração enorme!  É muito dócil, brincalhona e simplesmente ama estar perto de pessoas. Nunca demonstrou nenhum sinal de agressividade e se dá super bem com outros cães. Infelizmente, seus tutores irão se mudar para fora do país no início de 2026 e nos procuraram em busca de ajuda. E, como sempre, nosso foco é pensar no bem-estar e no futuro dos animais. Agora, nossa missão é encontrar para a Lolly uma família de verdade, que a ame e cuide dela por toda a vida. Se você acredita em segundas chances e tem amor de sobra para dar, conheça a Lolly! Entre em contato ou nos ajude compartilhando para que o lar ideal chegue até ela.",
+        "idade": "9 anos",
+        "porte": "Médio",
+        "especie": "Cachorro",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
+    },
+
+    {
+        "id": 10,
+        "nome": "Sofia",
+        "estado": "Rio de Janeiro",
+        "local": "Barra Mansa",
+        "img":"Sofia.jpeg",
+        "descricao": "Sofia foi resgatada prenha nas ruas de VR. Ela é linda, muito carinhosa e carente. Infelizmente precisou ficar internada devido a complicações do parto, teve três filhotinhos e infelizmente um não resistiu. Os outros dois já foram adotados, agora só falta ela ter um final feliz! Garantimos a castração e o protocolo vacinal.",
+        "idade": "Não identificado",
+        "porte": "Pequeno",
+        "especie": "Gato",
+        "ong":"",
+        "ongId": 2,
+        "contato": " - "
     }
 ]
